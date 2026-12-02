@@ -8,6 +8,16 @@ the browser.
 > Working name. Everything here (code, characters, props, backgrounds) is original and
 > released under permissive licences. No assets or branding from other products.
 
+![The Frameling editor: library on the left, stage in the middle, inspector on the right, scenes and timeline below](docs/screenshots/editor.png)
+
+## Screenshots
+
+| Character creator | Script to video |
+| --- | --- |
+| ![Character creator with body, hair, face, clothes and wearables tabs and a live animated preview](docs/screenshots/character-creator.png) | ![Script to video dialog with a pasted dialogue script, shape, music and camera options](docs/screenshots/script-to-video.png) |
+| **Export presets** | **Turnaround views** |
+| ![Export dialog with Shorts, YouTube, square and project presets, thumbnail picker and format options](docs/screenshots/export.png) | ![Eight-view turnaround of two cartoon characters and a stick figure](docs/screenshots/turnaround.png) |
+
 ## What's in v0.1
 
 - **Scene editor**: drag, scale, rotate, flip and layer characters, props and text on a 1280×720 stage (also 1080p, vertical 9:16 and square).
